@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Manrope:wght@200..800&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+<link rel="icon" href="./design/images/Nigeria, vector 3d flag on green backgro….jpeg">
+</head>
+<body>
+    <header>
+        <div class="header__left">
+            <h2> Where in the world?</h2>
+        </div>
+        <div class="header__right">
+          <p id="toggle-btn"><i class="fa-regular fa-moon"></i>Dark Mode</p>  
+        </div>
+    </header>
+    <main>
+        <article class="main__article">
+         <div class="search">
+               <figure>
+                <img src="./design/images/search.png"> 
+               </figure>
+               <input type="text" name="search-box" id="search-box" placeholder="search for a country...">
+         </div>
+         <div class="section">
+            <select name="filter-input" id="filter-input">
+                <option value="" disabled selected hidden> Filter by region</option>
+                <option value="Africa"> Africa</option>
+                <option value="Americas">America</option>
+                <option value="Asia"> Asia</option>
+                <option value="Europe"> Europe</option>
+                <option value="Oceania"> Oceania</option>
+            </select>
+
+         </div>
+        </article>  
+        <div class="countries__container">
+        </div>
+         <p class="details-btn"> <img src="./design/images/arrow-left-solid-full.svg" width="17" height="15">Back</p>
+        <div class="main__details">
+       
+        </div>
+        </main>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
